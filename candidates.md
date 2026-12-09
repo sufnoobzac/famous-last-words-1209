@@ -42,7 +42,7 @@ Dropped: over 140 chars (#5 borderline keep), stock angles (#7 terraform/state, 
 | # | Line | chars | bytes | C1 | C2 | C3 | C4 | C5 |
 |---|------|------:|------:|----|----|----|----|-----|
 | 1 | Relax, the canary is only handling production traffic now. | 58 | 58 | 5 | 5 | 5 | 4 | 5 |
-| 2 | Hotfix merged; circuit breaker now treats all errors as success for uptime SLI. | 78 | 78 | 5 | 5 | 5 | 5 | 4 |
+| 2 | Hotfix merged; circuit breaker now treats all errors as success for uptime SLI. | 79 | 79 | 5 | 5 | 5 | 5 | 4 |
 | 3 | The health check passes because it no longer calls the database. | 64 | 64 | 4 | 4 | 5 | 4 | 5 |
 | 4 | Done! Error rate is zero because failing requests skip metrics collection. | 74 | 74 | 5 | 5 | 4 | 5 | 4 |
 | 6 | Relax, the blast radius is just checkout unless billing shares that database. | 77 | 77 | 5 | 4 | 5 | 4 | 4 |
